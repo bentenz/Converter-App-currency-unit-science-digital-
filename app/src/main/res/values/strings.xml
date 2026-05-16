@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Converter</string>
+
+    <!-- Navigation Menu -->
+    <string name="nav_currency">Currency</string>
+    <string name="nav_basic_units">Units</string>
+    <string name="nav_science">Science</string>
+    <string name="nav_digital">Digital</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_about">About Us</string>
+
+    <!-- Currency Fragment -->
+    <string name="currency_title">Currency Converter</string>
+    <string name="currency_from">From</string>
+    <string name="currency_to">To</string>
+    <string name="currency_amount">Amount</string>
+    <string name="currency_result">Result</string>
+    <string name="currency_last_updated">Last Updated</string>
+    <string name="currency_offline">Offline Mode</string>
+    <string name="currency_loading">Loading exchange rates...</string>
+
+    <!-- Unit Conversion -->
+    <string name="unit_length">Length</string>
+    <string name="unit_weight">Weight</string>
+    <string name="unit_temperature">Temperature</string>
+    <string name="unit_area">Area</string>
+    <string name="unit_pressure">Pressure</string>
+    <string name="unit_energy">Energy</string>
+    <string name="unit_speed">Speed</string>
+    <string name="unit_force">Force</string>
+    <string name="unit_digital">Digital Storage</string>
+
+    <!-- Input/Output -->
+    <string name="hint_enter_value">Enter value</string>
+    <string name="label_input">Input</string>
+    <string name="label_output">Output</string>
+
+    <!-- Buttons -->
+    <string name="btn_add_favorite">Add to Favorites</string>
+    <string name="btn_remove_favorite">Remove from Favorites</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_copy">Copy</string>
+    <string name="action_theme_toggle">Toggle Theme</string>
+
+    <!-- Messages -->
+    <string name="msg_added_favorite">Added to Favorites</string>
+    <string name="msg_removed_favorite">Removed from Favorites</string>
+    <string name="msg_error_network">Network error. Using cached data.</string>
+    <string name="msg_no_favorites">No favorites yet. Start by adding one!</string>
+    <string name="msg_search_hint">Search units or currencies...</string>
+
+    <!-- About Us -->
+    <string name="about_features">Features</string>
+    <string name="about_features_list">• Real-time currency conversion\n• Multiple unit conversions (length, weight, temperature, etc.)\n• Offline mode with cached data\n• Save favorite conversions\n• Fast and accurate calculations</string>
+</resources>

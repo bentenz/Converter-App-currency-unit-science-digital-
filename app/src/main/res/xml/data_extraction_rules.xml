@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <domain includeSubdomains="true">exchangerate-api.com</domain>
+    <domain includeSubdomains="true">system</domain>
+</data-extraction-rules>

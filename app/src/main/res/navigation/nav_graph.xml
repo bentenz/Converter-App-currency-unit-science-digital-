@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/currencyFragment">
+
+    <fragment
+        android:id="@+id/currencyFragment"
+        android:name="com.yourapp.converter.ui.fragments.CurrencyFragment"
+        android:label="Currency" />
+
+    <fragment
+        android:id="@+id/baseUnitsFragment"
+        android:name="com.yourapp.converter.ui.fragments.BaseUnitsFragment"
+        android:label="Units" />
+
+    <fragment
+        android:id="@+id/scienceFragment"
+        android:name="com.yourapp.converter.ui.fragments.ScienceFragment"
+        android:label="Science" />
+
+    <fragment
+        android:id="@+id/digitalFragment"
+        android:name="com.yourapp.converter.ui.fragments.DigitalFragment"
+        android:label="Digital" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.yourapp.converter.ui.fragments.AboutFragment"
+        android:label="About Us" />
+
+</navigation>

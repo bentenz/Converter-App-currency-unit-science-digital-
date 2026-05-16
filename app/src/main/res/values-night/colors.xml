@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors (Dark Mode) -->
+    <color name="primary">#C5C9FF</color>
+    <color name="primary_container">#3B3FD9</color>
+    <color name="on_primary">#1A1A1A</color>
+
+    <!-- Secondary Colors (Dark Mode) -->
+    <color name="secondary">#4DD0E1</color>
+    <color name="secondary_container">#00838F</color>
+    <color name="on_secondary">#1A1A1A</color>
+
+    <!-- Tertiary Colors (Dark Mode) -->
+    <color name="tertiary">#FF99B8</color>
+    <color name="tertiary_container">#C2185B</color>
+    <color name="on_tertiary">#FFFFFF</color>
+
+    <!-- Background & Surface -->
+    <color name="background">#0F0F0F</color>
+    <color name="on_background">#F5F5F5</color>
+    <color name="surface">#131313</color>
+    <color name="surface_bright">#2A2A2A</color>
+    <color name="surface_dim">#0F0F0F</color>
+    <color name="on_surface">#E0E0E0</color>
+
+    <!-- Error -->
+    <color name="error">#FF8A80</color>
+    <color name="error_container">#C62828</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Outline & Others -->
+    <color name="outline">#595959</color>
+    <color name="outline_variant">#4A4A4A</color>
+    <color name="scrim">#FFFFFF</color>
+    <color name="colorOnSurfaceVariant">#B8B8B8</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#C5C9FF</color>
+    <color name="gradient_end">#4DD0E1</color>
+
+    <!-- Accent & Hover Colors -->
+    <color name="accent_light">#E3E5FF</color>
+    <color name="accent_dark">#4D51FF</color>
+    <color name="hover_overlay">#FFFFFF26</color>
+
+    <!-- Card Backgrounds -->
+    <color name="card_background">#1F1F2E</color>
+    <color name="card_background_secondary">#2A2A3E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F5F5F5</color>
+    <color name="text_secondary">#B8B8B8</color>
+    <color name="text_tertiary">#808080</color>
+    <color name="text_light">#000000</color>
+
+    <!-- Shadow Colors -->
+    <color name="shadow_light">#0D000000</color>
+    <color name="shadow_medium">#19000000</color>
+    <color name="shadow_dark">#33000000</color>
+</resources>

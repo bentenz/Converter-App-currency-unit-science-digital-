@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/currencyFragment"
+        android:icon="@drawable/ic_currency"
+        android:title="@string/nav_currency" />
+
+    <item
+        android:id="@+id/baseUnitsFragment"
+        android:icon="@drawable/ic_units"
+        android:title="@string/nav_basic_units" />
+
+    <item
+        android:id="@+id/scienceFragment"
+        android:icon="@drawable/ic_science"
+        android:title="@string/nav_science" />
+
+    <item
+        android:id="@+id/digitalFragment"
+        android:icon="@drawable/ic_digital"
+        android:title="@string/nav_digital" />
+</menu>
