@@ -8,12 +8,10 @@ Aplikasi Android modern untuk konversi mata uang real-time dan berbagai satuan f
 - **Unit Converter**: Panjang, berat, suhu, luas, tekanan, energi, kecepatan, gaya, penyimpanan digital
 - **Offline Mode**: Caching otomatis ke Room Database
 - **Dark/Light Mode**: Tema dinamis sesuai sistem Android
-- **Material Design 3**: UI modern dengan warna primary (indigo), secondary (cyan), tertiary (pink)
-
+- 
 ---
 
 ## ✨ Fitur Utama
-
 ### 1. **Currency Converter**
 
 - Konversi mata uang real-time dengan 30+ currency
@@ -221,11 +219,6 @@ Atau gunakan physical device dengan USB debugging enabled.
 # Atau via terminal:
 ./gradlew installDebug
 ```
-
-**Expected Result**: Aplikasi terbuka dengan 5 tab navigation (Currency, Units, Science, Digital, Favorites)
-
----
-
 ## 📝 Panduan Penggunaan
 
 ### 🔗 Tab 1: Currency (Konversi Mata Uang)
@@ -238,71 +231,12 @@ Atau gunakan physical device dengan USB debugging enabled.
 - Copy hasil ke clipboard
 - Save ke favorites
 
-**Cara Pakai:**
-
-1. Pilih **From** (mata uang asal) dari dropdown
-2. Pilih **To** (mata uang tujuan) dari dropdown
-3. Ketik **Amount** (jumlah uang)
-4. Hasil konversi ditampilkan otomatis
-5. Klik **Copy** untuk copy nilai hasil
-6. Klik **Add to Favorites** untuk simpan konversi ini
-
 **Offline Mode:**
 
 - **Pertama kali**: Aplikasi fetch data dari ExchangeRate API
 - **Setelah itu**: Data ter-cache ke Room Database
 - **Tanpa internet**: Aplikasi gunakan data cached terakhir
 - **Rate update**: Otomatis update saat tersedia koneksi internet
-
-### 📏 Tab 2: Basic Units (Konversi Satuan Dasar)
-
-**Kategori Tersedia:**
-
-- **Length**: m, km, cm, mm, mile, yard, foot, inch
-- **Weight**: kg, g, mg, lb, oz, ton
-- **Temperature**: °C, °F, K
-- **Area**: m², km², cm², mi², yd², ft², hectare, acre
-
-**Cara Pakai:**
-
-1. Pilih **Category** (panjang, berat, suhu, luas)
-2. Pilih **Input Unit** (satuan sumber)
-3. Ketik **value** di input field
-4. Lihat **hasil semua satuan** di list bawah (otomatis dihitung)
-5. Klik **Copy** di setiap item untuk copy nilai individual
-
-### 🧪 Tab 3: Science (Konversi Satuan Sains & Teknik)
-
-**Kategori Tersedia:**
-
-- **Pressure**: Pa, kPa, bar, atm, PSI, mmHg
-- **Energy**: J, kJ, cal, kcal, Wh, kWh, eV
-- **Speed**: m/s, km/h, mph, ft/s, knot
-- **Force**: N, kN, lbf, dyne
-
-**Cara Pakai:**
-
-1. Pilih **Type** (pressure, energy, speed, force)
-2. Pilih **Input Unit** dari dropdown
-3. Ketik **nilai**
-4. Hasil semua satuan di kategori ditampilkan otomatis
-5. Copy hasil sesuai kebutuhan
-
-### 💾 Tab 4: Digital Storage (Konversi Satuan Digital)
-
-**Satuan Tersedia:**
-
-- **Byte-based**: Byte, KB, MB, GB, TB, PB
-- **Bit-based**: Bit, Kilobit, Megabit, Gigabit
-
-**Cara Pakai:**
-
-1. Pilih **Input Unit** (Byte, KB, MB, GB, TB, PB, Bit, dll)
-2. Ketik **jumlah**
-3. Lihat konversi ke semua satuan digital lainnya
-4. Copy nilai yang diperlukan
-
----
 
 ## 🔧 Troubleshooting & FAQ
 
@@ -471,18 +405,6 @@ Response: { "base": "USD", "rates": { "EUR": 0.92, "GBP": 0.73, ... }, "date": "
 
 ---
 
-## 🎨 Customization
-
-### **Mengubah Warna Tema:**
-
-Edit file `res/values/colors.xml` dan `res/values-night/colors.xml`
-
-```xml
-<color name="primary">#6366F1</color>         <!-- Indigo -->
-<color name="secondary">#00BCD4</color>       <!-- Cyan -->
-<color name="tertiary">#FF6B9D</color>        <!-- Pink -->
-```
-
 ### **Menambah Currency Baru:**
 
 Edit `CurrencyRepository.kt`:
@@ -542,7 +464,7 @@ Edit `UnitConversionHelper.kt`, tambahkan function baru (misal untuk `convertVol
 
 ---
 
-## 📞 Support & Issues
+## Support & Issues
 
 Jika mengalami masalah:
 
@@ -553,29 +475,6 @@ Jika mengalami masalah:
 
 ---
 
-## 🎯 Future Enhancements (Optional)
-
-- [ ] Infinite scroll untuk currency list
-- [ ] History tracking konversi
-- [ ] Widget untuk quick access
-- [ ] Voice input untuk nilai konversi
-- [ ] Share hasil konversi
-- [ ] Multiple language support
-- [ ] Custom unit creation
-- [ ] Calculator built-in (+ - × ÷)
-
----
-
-## ✅ Verifikasi Build
-
-Sebelum release:
-
-```bash
-./gradlew clean build
-./gradlew bundleRelease
-```
-
----
 
 **Build Status:** ✓ Ready to Run  
 **Last Updated:** May 7, 2026  
